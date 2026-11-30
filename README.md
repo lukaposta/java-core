@@ -1,6 +1,6 @@
 # Java Core Foundations
 
-A collection of Java projects and exercises developed during Phase 1 of my Java Backend Developer learning roadmap.
+A collection of Java projects and exercises developed during my Java Backend Developer learning roadmap.
 
 ## Projects
 
